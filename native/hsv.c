@@ -22,6 +22,6 @@ static int hsv(int h, int s, int v) {
 
 static void start(SDL_Window *window) {
     (void)window;
-    moi_plugin_bind("spectrum_hsv", (void *)hsv);
+    moi_plugin_bind("moi_spectrum_hsv", (void *)hsv);
 }
-const MoiPluginV1 moi_spectrum_plugin = { .init = start };
+const MoiPluginV1 moi_moi_spectrum_plugin = { .init = start };

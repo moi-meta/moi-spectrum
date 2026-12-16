@@ -1,6 +1,6 @@
 {
-  "name": "spectrum",
-  "version": "1.0.1",
+  "name": "moi-spectrum",
+  "version": "2.0.0",
   "native": {
     "abi": 1,
     "sdk": {
