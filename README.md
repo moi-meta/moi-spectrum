@@ -1,6 +1,14 @@
 # moi-spectrum
 
-Convert HSV to packed RGB with a small native plugin for moi. It uses ABI 1 on Windows x64, Android arm64-v8a and Android x86_64. There are no additional binaries or permissions.
+Convert HSV to packed RGB with a small native plugin for moi. It uses ABI 1. There are no additional binaries or permissions.
+
+**[2.0.0](https://github.com/moi-meta/moi-spectrum/releases/tag/v2.0.0)** · [moi SDK](https://github.com/moi-meta/moi#installation) 0.24.0 or later in the 0.x series
+
+**Targets** Windows x64, Android ARM64 and Android x86-64
+
+## Use in a project
+
+Run from the directory containing `moi.json`.
 
 ```sh
 moi add moi-spectrum@2.0.0
@@ -12,7 +20,9 @@ moi add moi-spectrum@2.0.0
 (spectrum/hsv->rgb -60 100 100)  ; #xff00ff
 ```
 
-Call `hsv->rgb` in a running app. Hue wraps at 360 degrees. Saturation and value are integer percentages from 0 to 100. The result is a packed `#xRRGGBB` integer.
+Call `spectrum/hsv->rgb` in a running app after the plugin is registered. For a ready-made palette with keyboard navigation, use [moi-swatches](https://github.com/moi-meta/moi-swatches). Hue wraps at 360 degrees. Saturation and value are integer percentages from 0 to 100. The result is a packed `#xRRGGBB` integer.
+
+See [Palette](https://github.com/moi-meta/moi/tree/main/examples/palette) for a working example.
 
 ## Compatibility
 
