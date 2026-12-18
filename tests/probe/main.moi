@@ -1,9 +1,12 @@
 (import
+  (open moi/test)
   moi
   moi-spectrum:spectrum)
 
-(assert (= (spectrum/hsv->rgb -60 100 100) #xff00ff))
-(assert (= (spectrum/hsv->rgb 180 100 100) #x00ffff))
+(test "moi-spectrum release probe"
+  (expect (= (spectrum/hsv->rgb -60 100 100) #xff00ff))
+  (expect (= (spectrum/hsv->rgb 180 100 100) #x00ffff)))
+
 (moi/log-line "PASS package probe")
 
 (defevent update [model event]
