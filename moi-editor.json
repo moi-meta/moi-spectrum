@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "libraries": {
+    "moi-spectrum": {
+      "hsv->rgb": {
+        "signatures": [
+          [
+            "hue",
+            "saturation",
+            "value"
+          ]
+        ],
+        "summary": "Convert integer hue in degrees and integer saturation and value percentages (0–100) to RGB.",
+        "returns": "A packed RGB integer.",
+        "example": "(@ 165 80 90)"
+      }
+    }
+  }
+}
