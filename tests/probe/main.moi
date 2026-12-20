@@ -4,6 +4,12 @@
   moi-spectrum:spectrum)
 
 (test "moi-spectrum release probe"
+  (expect (spectrum/hsv->rgb 360 100 100) => #xff0000)
+  (expect (spectrum/hsv->rgb 120 100 100) => #x00ff00)
+  (expect (spectrum/hsv->rgb 240 100 100) => #x0000ff)
+  (expect (spectrum/hsv->rgb 275 0 100) => #xffffff)
+  (expect (spectrum/hsv->rgb 275 100 0) => 0)
+  (expect-raises error? (spectrum/hsv->rgb 0 101 100))
   (expect (= (spectrum/hsv->rgb -60 100 100) #xff00ff))
   (expect (= (spectrum/hsv->rgb 180 100 100) #x00ffff)))
 

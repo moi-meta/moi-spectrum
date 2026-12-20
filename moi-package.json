@@ -1,10 +1,10 @@
 {
   "name": "moi-spectrum",
-  "version": "2.1.1",
+  "version": "2.2.0",
   "native": {
-    "abi": 1,
+    "abi": 2,
     "sdk": {
-      "min": "0.24.0",
+      "min": "0.71.0",
       "before": "1.0.0"
     },
     "targets": {
