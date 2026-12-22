@@ -2,7 +2,7 @@
 
 Native HSV to RGB color conversion without external libraries.
 
-**5.0.0** for moi 2.0.0-beta.1 · [API reference](https://moi-meta.github.io/moi/v2.0.0-beta.1/#moi-spectrum@5.0.0) · [Registry](https://moi-meta.github.io/moi-registry/?package=moi-spectrum@5.0.0) · [For moi 1.1](https://github.com/moi-meta/moi-spectrum/tree/v4.0.0)
+**5.0.0** for moi 2.0.0 · [API reference](https://moi-meta.github.io/moi/v2.0.0/#moi-spectrum@5.0.0) · [Registry](https://moi-meta.github.io/moi-registry/?package=moi-spectrum@5.0.0) · [For moi 1.1](https://github.com/moi-meta/moi-spectrum/tree/v4.0.0)
 
 Convert HSV to packed RGB with a small native plugin for moi. It registers the conversion function with the ABI 2 plugin host. There are no additional binaries or permissions.
 
@@ -36,7 +36,7 @@ Run `moi publish . --output out` to validate and package the source locally. See
 
 ## Release probe
 
-From a [moi 2.0.0-beta.1](https://github.com/moi-meta/moi/blob/v2.0.0-beta.1/docs/testing.md#testing-an-app) checkout, run `moi test --suite package-probe --source ../moi-spectrum`. This builds a temporary release from the local package and runs [the probe](tests/probe/main.moi) with the SDK’s expectations.
+From a [moi 2.0.0](https://github.com/moi-meta/moi/blob/v2.0.0/docs/testing.md#testing-an-app) checkout, run `moi test --suite package-probe --source ../moi-spectrum`. This builds a temporary release from the local package and runs [the probe](tests/probe/main.moi) with the SDK’s expectations.
 
 ## Public API
 
@@ -48,4 +48,4 @@ Select a call for its parameters, return value, examples and source. For local h
 
 | Call | Purpose |
 | --- | --- |
-| [`(spectrum/hsv->rgb hue saturation value)`](https://moi-meta.github.io/moi/v2.0.0-beta.1/#moi-spectrum@5.0.0/hsv-%3Ergb) | Convert integer hue in degrees and integer saturation and value percentages (0–100) to RGB. |
+| [`(spectrum/hsv->rgb hue saturation value)`](https://moi-meta.github.io/moi/v2.0.0/#moi-spectrum@5.0.0/hsv-%3Ergb) | Convert integer hue in degrees and integer saturation and value percentages (0–100) to RGB. |
