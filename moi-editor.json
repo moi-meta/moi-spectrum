@@ -1,5 +1,5 @@
 {
-  "schema": 1,
+  "schema": 2,
   "libraries": {
     "moi-spectrum": {
       "hsv->rgb": {
@@ -12,7 +12,21 @@
         ],
         "summary": "Convert integer hue in degrees and integer saturation and value percentages (0–100) to RGB.",
         "returns": "A packed RGB integer.",
-        "example": "(@ 165 80 90)"
+        "example": "(@ 165 80 90)",
+        "parameters": {
+          "hue": {
+            "type": "integer",
+            "description": "Hue angle in degrees."
+          },
+          "saturation": {
+            "type": "integer",
+            "description": "Saturation, 0 to 100 percent."
+          },
+          "value": {
+            "type": "integer",
+            "description": "Brightness, 0 to 100 percent."
+          }
+        }
       }
     }
   }

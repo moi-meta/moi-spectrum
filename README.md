@@ -1,6 +1,8 @@
 # moi-spectrum
 
-Use [moi-spectrum 3.0.0](https://github.com/moi-meta/moi-spectrum/tree/v3.0.0) with [moi 0.85](https://github.com/moi-meta/moi/blob/v0.85.0/docs/sdk-upgrades.md). The catalog also admits 1.0.0-rc.1, 1.0.0-rc.2 and stable 1.0.x. For an older SDK, keep [2.2.0](https://github.com/moi-meta/moi-spectrum/tree/v2.2.0) and its original pins.
+Native HSV to RGB color conversion without external libraries.
+
+**4.0.0** for moi 1.1 · [API reference](https://moi-meta.github.io/moi/v1.1.0/#moi-spectrum@4.0.0) · [Registry](https://moi-meta.github.io/moi-registry/?package=moi-spectrum@4.0.0) · [For moi 1.0.x](https://github.com/moi-meta/moi-spectrum/tree/v3.0.0)
 
 Convert HSV to packed RGB with a small native plugin for moi. It registers the conversion function with the ABI 2 plugin host. There are no additional binaries or permissions.
 
@@ -13,7 +15,7 @@ The [editor metadata](moi-editor.json) ships with this version. Run `moi deps .`
 Run from the directory containing `moi.json`.
 
 ```sh
-moi add moi-spectrum@3.0.0
+moi add moi-spectrum@4.0.0
 ```
 
 ```scheme
@@ -34,4 +36,16 @@ Run `moi publish . --output out` to validate and package the source locally. See
 
 ## Release probe
 
-From a [moi 0.85.0 or later](https://github.com/moi-meta/moi/blob/main/docs/testing.md#testing-an-app) checkout, run `moi test --suite package-probe --source ../moi-spectrum`. This builds a temporary release from the local package and runs [the probe](tests/probe/main.moi) with the SDK’s expectations.
+From a [moi 1.1.0 or later](https://github.com/moi-meta/moi/blob/main/docs/testing.md#testing-an-app) checkout, run `moi test --suite package-probe --source ../moi-spectrum`. This builds a temporary release from the local package and runs [the probe](tests/probe/main.moi) with the SDK’s expectations.
+
+## Public API
+
+Select a call for its parameters, return value, examples and source. For local help use `moi api list moi-spectrum`.
+
+### `moi-spectrum`
+
+`(import moi-spectrum:spectrum)`
+
+| Call | Purpose |
+| --- | --- |
+| [`(spectrum/hsv->rgb hue saturation value)`](https://moi-meta.github.io/moi/v1.1.0/#moi-spectrum@4.0.0/hsv-%3Ergb) | Convert integer hue in degrees and integer saturation and value percentages (0–100) to RGB. |
